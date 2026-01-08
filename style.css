@@ -1,0 +1,632 @@
+/* =======================
+   GLOBAL
+======================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+body {
+    background: #0b0e13;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* =======================
+   NAVBAR
+======================= */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(10, 12, 18, 0.75);
+    backdrop-filter: blur(12px);
+    z-index: 1000;
+}
+
+.logo-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+}
+
+.logo-img {
+    width: 36px;
+}
+
+.logo-text {
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.navbar nav a {
+    margin-left: 28px;
+    text-decoration: none;
+    color: #d6d6d6;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.navbar nav a:hover {
+    color: #ffffff;
+}
+
+/* =======================
+   HERO 
+======================= */
+.cinematic-ui {
+    min-height: 100vh;
+    background: 
+        linear-gradient(to bottom, rgba(10,12,18,0.65), rgba(10,12,18,0.95)),
+        url("images/hero.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 120px;
+}
+
+/* Main Card */
+.ui-card {
+    width: 90%;
+    max-width: 1200px;
+    background: rgba(18, 22, 32, 0.65);
+    backdrop-filter: blur(20px);
+    border-radius: 28px;
+    padding: 50px;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 40px;
+    position: relative;
+    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.7);
+}
+
+/* =======================
+   LEFT CONTENT
+======================= */
+.ui-left h1 {
+    font-size: 46px;
+    font-weight: 700;
+    line-height: 1.15;
+    margin-bottom: 24px;
+}
+
+.ui-left p {
+    color: #c8c8c8;
+    max-width: 520px;
+    margin-bottom: 36px;
+}
+
+.ui-btn {
+    display: inline-block;
+    padding: 14px 30px;
+    border-radius: 999px;
+    background: #ffffff;
+    color: #000000;
+    font-weight: 600;
+    text-decoration: none;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.ui-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px rgba(255, 255, 255, 0.25);
+}
+
+/* =======================
+   RIGHT SYSTEM PANEL
+======================= */
+.ui-right {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+}
+
+.status {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    background: #2cff6b;
+    border-radius: 50%;
+    box-shadow: 0 0 12px #2cff6b;
+}
+
+.info h4 {
+    font-size: 11px;
+    color: #8a8a8a;
+    letter-spacing: 1px;
+    margin-bottom: 4px;
+}
+
+.info p {
+    font-size: 15px;
+}
+
+/* Timeline */
+.timeline {
+    display: flex;
+    gap: 14px;
+}
+
+.timeline span {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 1px solid #444;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    color: #777;
+}
+
+.timeline .active {
+    background: #ffffff;
+    color: #000000;
+    border-color: transparent;
+}
+
+/* =======================
+   BOTTOM STATS
+======================= */
+.ui-stats {
+    position: absolute;
+    bottom: -28px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #ffffff;
+    color: #000000;
+    padding: 14px 34px;
+    border-radius: 999px;
+    display: flex;
+    gap: 32px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+/* =======================
+   SECTIONS
+======================= */
+section {
+    padding: 100px 10%;
+}
+
+section h2 {
+    font-size: 36px;
+    margin-bottom: 24px;
+}
+
+section p {
+    color: #c4c4c4;
+    max-width: 800px;
+    margin-bottom: 20px;
+}
+
+/* =======================
+   CARDS
+======================= */
+.three-cards {
+    background: #0e121a;
+}
+
+.three-cards .card {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 18px;
+    padding: 28px;
+    margin-top: 30px;
+    transition: transform 0.25s;
+}
+
+.three-cards .card:hover {
+    transform: translateY(-6px);
+}
+
+
+   HOW IT WORKS
+======================= */
+.steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+}
+
+.step {
+    background: rgba(255,255,255,0.05);
+    padding: 24px;
+    border-radius: 16px;
+    font-weight: 600;
+}
+
+.step span {
+    display: block;
+    font-weight: 400;
+    color: #b8b8b8;
+    margin-top: 8px;
+}
+
+/* =======================
+   STATS
+======================= */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 24px;
+    margin-top: 40px;
+}
+
+.stat {
+    background: rgba(255,255,255,0.05);
+    padding: 26px;
+    border-radius: 18px;
+    font-weight: 700;
+}
+
+.stat span {
+    display: block;
+    font-weight: 400;
+    color: #bdbdbd;
+    margin-top: 6px;
+}
+
+/* =======================
+   INDUSTRIES
+======================= */
+.industry-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.industry {
+    background: rgba(255,255,255,0.05);
+    padding: 22px;
+    border-radius: 16px;
+    text-align: center;
+}
+
+/* =======================
+   FOOTER
+======================= */
+footer {
+    padding: 40px;
+    text-align: center;
+    background: #080a0f;
+    color: #777;
+    font-size: 14px;
+}
+
+/* =======================
+   CONTACT PAGE HEADER
+======================= */
+.page-header {
+    padding: 160px 10% 80px;
+    text-align: center;
+    background:
+        linear-gradient(to bottom, rgba(10,12,18,0.75), rgba(10,12,18,0.95)),
+        url("images/contact-bg.jpg") center/cover no-repeat;
+}
+
+.page-header h1 {
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+.page-header p {
+    color: #bdbdbd;
+    font-size: 16px;
+}
+
+/* =======================
+   CONTACT FORM SECTION
+======================= */
+.contact-form {
+    display: flex;
+    justify-content: center;
+    padding: 80px 10% 120px;
+    background: #0b0e13;
+}
+
+/* Glass Card */
+.contact-form form {
+    width: 100%;
+    max-width: 520px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(16px);
+    border-radius: 24px;
+    padding: 40px;
+    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6);
+}
+
+/* Inputs */
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 14px 16px;
+    margin-bottom: 18px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 12px;
+    color: #ffffff;
+    font-size: 14px;
+    outline: none;
+    transition: border 0.3s, background 0.3s;
+}
+
+.contact-form textarea {
+    resize: none;
+    height: 120px;
+}
+
+/* Placeholder */
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: #9a9a9a;
+}
+
+/* Focus State */
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #ffffff;
+    background: rgba(255, 255, 255, 0.12);
+}
+
+/* Button */
+.contact-form button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 999px;
+    background: #ffffff;
+    color: #000000;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.contact-form button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 30px rgba(255, 255, 255, 0.25);
+}
+
+/* =======================
+   RESPONSIVE
+======================= */
+@media (max-width: 768px) {
+    .page-header h1 {
+        font-size: 32px;
+    }
+
+    .contact-form form {
+        padding: 30px 24px;
+    }
+}
+
+/* =======================
+   SERVICES PAGE ONLY
+======================= */
+
+.services-page .page-header {
+    padding: 160px 10% 80px;
+    text-align: center;
+    background:
+        linear-gradient(to bottom, rgba(10,12,18,0.75), rgba(10,12,18,0.95)),
+        url("images/services-bg.jpg") center/cover no-repeat;
+}
+
+.services-page .service-list {
+    padding: 80px 10%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+.services-page .service-card {
+    background: rgba(255,255,255,0.05);
+    border-radius: 20px;
+    padding: 32px;
+    transition: transform 0.25s;
+}
+
+.services-page .service-card:hover {
+    transform: translateY(-6px);
+}
+
+.services-page .service-details {
+    padding: 100px 10%;
+    background: #0e121a;
+}
+
+.services-page .service-details h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.services-page .section-intro {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 60px;
+    color: #bdbdbd;
+}
+
+.services-page .details-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+.services-page .detail {
+    background: rgba(255,255,255,0.05);
+    padding: 28px;
+    border-radius: 18px;
+}
+
+.services-page .service-process {
+    padding: 100px 10%;
+}
+
+.services-page .process-steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 24px;
+    margin-top: 40px;
+}
+
+.services-page .process-step {
+    background: rgba(255,255,255,0.05);
+    padding: 26px;
+    border-radius: 16px;
+    text-align: center;
+}
+
+.services-page .process-step span {
+    display: block;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.services-page .service-cta {
+    padding: 120px 10%;
+    text-align: center;
+    background: linear-gradient(to bottom, #0b0e13, #080a0f);
+}
+
+/* =======================
+   TECHNOLOGY PAGE ONLY
+======================= */
+
+/* PAGE HEADER WITH CINEMATIC BACKGROUND */
+.technology-page .page-header {
+    padding: 160px 10% 80px;
+    text-align: center;
+    background:
+        linear-gradient(to bottom, rgba(10,12,18,0.75), rgba(10,12,18,0.95)),
+        url("images/technology-bg.jpeg") center/cover no-repeat;
+}
+
+.technology-page .page-header h1 {
+    font-size: 44px;
+    margin-bottom: 14px;
+}
+
+.technology-page .page-header p {
+    color: #bdbdbd;
+    font-size: 16px;
+}
+
+/* =======================
+   TECH HERO
+======================= */
+.technology-page .tech-hero {
+    padding: 100px 10% 60px;
+    text-align: center;
+    background: #0b0e13;
+}
+
+.technology-page .tech-hero h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.technology-page .tech-hero p {
+    max-width: 900px;
+    margin: 0 auto;
+    color: #c4c4c4;
+}
+
+/* =======================
+   TECH SECTIONS
+======================= */
+.technology-page .tech-section {
+    padding: 80px 10%;
+    background: #0e121a;
+}
+
+/* TECH BLOCK */
+.technology-page .tech-block {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(14px);
+    border-radius: 22px;
+    padding: 40px;
+    margin-bottom: 40px;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6);
+    transition: transform 0.3s ease;
+}
+
+.technology-page .tech-block:hover {
+    transform: translateY(-6px);
+}
+
+/* HEADINGS */
+.technology-page .tech-block h2 {
+    font-size: 24px;
+    margin-bottom: 14px;
+}
+
+.technology-page .tech-block h4 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #aaaaaa;
+    letter-spacing: 1px;
+}
+
+/* TEXT */
+.technology-page .tech-block p {
+    color: #cfcfcf;
+    margin-bottom: 16px;
+}
+
+/* LISTS */
+.technology-page .tech-block ul {
+    margin-left: 20px;
+    margin-bottom: 16px;
+}
+
+.technology-page .tech-block ul li {
+    color: #bdbdbd;
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+
+/* RESULT / OUTCOME TEXT */
+.technology-page .result {
+    margin-top: 12px;
+    font-size: 14px;
+    color: #eaeaea;
+}
+
+.technology-page footer {
+    background: #080a0f;
+}
+
+/* =======================
+   RESPONSIVE
+======================= */
+@media (max-width: 768px) {
+    .technology-page .page-header h1 {
+        font-size: 32px;
+    }
+
+    .technology-page .tech-block {
+        padding: 28px;
+    }
+}
